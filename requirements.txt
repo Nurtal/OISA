@@ -1,0 +1,7 @@
+# Runtime dependencies for the OISA orchestrator + adapters.
+# CompuCell3D 4.8.0 must be installed via conda (see README).
+libroadrunner==2.9.2
+jsonschema>=4.20
+numpy
+matplotlib
+pytest

@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.pytest_cache/
+venv/
+.venv/
+env/
+.DS_Store
+*.swp
+/results/issl_influenza/
+/tmp/
+oisa_ipc_*/
