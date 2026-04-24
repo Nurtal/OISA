@@ -1,8 +1,8 @@
 # OISA — Orchestrated Immune Simulation Architecture
 
-Reference implementation accompanying the IEEE BIBM 2026 paper
+Reference implementation accompanying the paper
 **"OISA: A Formalism-Agnostic Orchestration Framework for Composable Immune
-Digital Twins"** (N. Foulquier, LBAI Inserm U1227, UBO Brest).
+Digital Twins"**.
 
 OISA couples heterogeneous immunology models — continuous ODEs and spatial
 agent-based models — into a single digital-twin pipeline, with **zero
@@ -70,7 +70,7 @@ Two Python environments are required — the CC3D ABM and the ODE/orchestrator
 sides have incompatible shared-library requirements and live in separate
 envs. This split mirrors the paper (§V-A).
 
-### 1. `cc3d48-env` — CompuCell3D 4.8.0 (ABM side, orchestrator driver)
+### 1. `cc3d48-env` - CompuCell3D 4.8.0 (ABM side, orchestrator driver)
 
 ```bash
 # Install once (conda / mamba)
@@ -156,7 +156,7 @@ pytest tests/test_paper_consistency.py -v
 Totals: **68 adapter/integration tests + 51 paper-consistency tests = 119
 tests**, all green on the shipped `results/issl_14d_n20/` dataset.
 
-## ISSL — the common signal format
+## ISSL - the common signal format
 
 The ISSL (Internal Simulation State Log) is the only communication channel
 between adapters. Each adapter emits a JSON-LD document per checkpoint with
@@ -189,12 +189,5 @@ The manuscript is maintained in the sibling repository
 
 ## Citation
 
-If you use this code, please cite the paper (BibTeX will be added once the
-BIBM 2026 proceedings DOI is available):
+Pending
 
-```
-Foulquier, N. "OISA: A Formalism-Agnostic Orchestration Framework for
-Composable Immune Digital Twins." IEEE BIBM 2026 (to appear).
-```
-
-Correspondence: `nathan.foulquier@univ-brest.fr`.
